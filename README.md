@@ -68,8 +68,8 @@ net-kritterz/
 This project is currently in an early development stage and is best described as a lightweight browser-based prototype and landing page. The repository is designed to grow over time as the game evolves.
 
 ## Wiki and Documentation
-- GitHub Wiki: https://github.com/Bok5556/net-kritterz/wiki
-- Repository: https://github.com/Bok5556/net-kritterz
+- GitHub Wiki: https://github.com/kloustudios/net-kritterz/wiki
+- Repository: https://github.com/kloustudios/net-kritterz
 
 ## Licensing and EULA
 This project includes legal documents to clarify how the code and assets may be used.
@@ -88,7 +88,7 @@ Contributions are not welcome as development grows.
 
 ## Contact
 - GitHub: https://github.com/Bok5556
-- Repository: https://github.com/Bok5556/net-kritterz
+- Repository: https://github.com/kloustudios/net-kritterz
 
 ## Status
 Net Kritterz is currently in early development and preparing for its upcoming Late 2026 Beta milestone.
